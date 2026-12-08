@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio Albin yafi adimanggala</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header class="main-header">
+        <div class="header-container">
+            <div class="brand">
+                <h1>XI TKJ 1</h1>
+            </div>
+
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="#AboutMe">About Me</a></li>
+                    <li><a href="#Skill">Skill</a></li>
+                    <li><a href="#Experience">Experience</a></li>
+                    <li><a href="#Galery">Gallery</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- WELCOME -->
+    <section class="welcome">
+        <h1>WELCOME TO MY PORTFOLIO</h1>
+        <h2>Albin yafi adimanggala</h2>
+        <p>
+            Selamat datang di website portofolio pribadi saya.
+            Kenali lebih dekat tentang diri, kemampuan,
+            dan pengalaman saya.
+        </p>
+        <a href="#AboutMe" class="btn">Explore More</a>
+    </section>
+
+    <!-- ABOUT ME -->
+    <section id="AboutMe" class="about-section">
+        <h2>A. ABOUT ME</h2>
+
+        <div class="table-container">
+            <table>
+                <tr>
+                    <th>Foto</th>
+                    <td>
+                        <img src="picture.jpeg" width="120" height="120"
+                        alt="Foto Albin">
+                    </td>
+                </tr>
+
+                <tr>
+                    <th>Nama</th>
+                    <td>Albin yafi adimanggala</td>
+                </tr>
+
+                <tr>
+                    <th>Alamat</th>
+                    <td>Kendalrejo,talun</td>
+                </tr>
+
+                <tr>
+                    <th>Kelas</th>
+                    <td>XI TKJ 1</td>
+                </tr>
+
+                <tr>
+                    <th>Jurusan</th>
+                    <td>Teknik Komputer dan Jaringan</td>
+                </tr>
+
+                <tr>
+                    <th>Pengalaman</th>
+                    <td>
+                        <ol>
+                            <li>Belajar jaringan komputer</li>
+                            <li>Belajar konfigurasi Mikrotik</li>
+                        </ol>
+                    </td>
+                </tr>
+
+                <tr>
+                    <th>Trainer</th>
+                    <td>
+                        <ul>
+                            <li>Google Master Trainer</li>
+                            <li>Trainer Mikrotik</li>
+                        </ul>
+                    </td>
+                </tr>
+            </table>
+        </div>
+    </section>
+
+    <!-- SKILL -->
+    <section id="Skill" class="skill-section">
+        <h2>B. MY SKILLS</h2>
+
+        <div class="skill-container">
+
+            <div class="skill-box">
+                <h3>Computer Networking</h3>
+                <p>Memahami dasar jaringan komputer.</p>
+            </div>
+
+            <div class="skill-box">
+                <h3>Mikrotik</h3>
+                <p>Mempelajari konfigurasi jaringan Mikrotik.</p>
+            </div>
+
+            <div class="skill-box">
+                <h3>Computer</h3>
+                <p>Mampu mengoperasikan komputer dan aplikasi.</p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section id="Experience" class="experience-section">
+        <h2>C. MY EXPERIENCE</h2>
+
+        <div class="experience-box">
+            <h3>Pengalaman Saya</h3>
+            <p>
+                Saya adalah siswa kelas XI TKJ 1 yang memiliki
+                ketertarikan pada dunia teknologi, komputer,
+                jaringan internet, dan konfigurasi perangkat jaringan.
+                Saya terus belajar untuk meningkatkan kemampuan
+                dan mendapatkan pengalaman baru.
+            </p>
+        </div>
+    </section>
+
+    <!-- GALLERY -->
+    <section id="Galery" class="gallery-section">
+        <h2>D. MY GALLERY</h2>
+
+        <div class="gallery-container">
+            <img src="picture.jpeg" alt="Foto 1">
+            <img src="picture2.jpeg" alt="Foto 2">
+            <img src="picture3.jpeg" alt="Foto 3">
+        </div>
+    </section>
+
+    <!-- FORM -->
+    <section id="kenal" class="form-section">
+        <h2>E. LET'S GET ACQUAINTED</h2>
+
+        <div class="form-box">
+            <form>
+                <label for="name">Nama:</label>
+                <input type="text" id="name" name="name"
+                placeholder="Masukkan nama kamu">
+
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email"
+                placeholder="Masukkan email kamu">
+
+                <label>Jenis Kelamin:</label>
+
+                <div class="radio-group">
+                    <input type="radio" id="male" name="gender" value="male">
+                    <label for="male">Laki-laki</label>
+
+                    <input type="radio" id="female" name="gender" value="female">
+                    <label for="female">Perempuan</label>
+                </div>
+
+                <label for="tempat">Tempat Lahir:</label>
+                <select id="tempat" name="tempat">
+                    <option value="">Pilih tempat lahir</option>
+                    <option value="blitar">Blitar</option>
+                    <option value="malang">Malang</option>
+                    <option value="surabaya">Surabaya</option>
+                    <option value="jakarta">Jakarta</option>
+                </select>
+
+                <label>Ciri Khas:</label>
+
+                <div class="radio-group">
+                    <input type="checkbox" id="friendly" name="criteria" value="ramah">
+                    <label for="friendly">Ramah</label>
+
+                    <input type="checkbox" id="cakep" name="criteria" value="cakep">
+                    <label for="cakep">Cakep</label>
+                </div>
+
+                <label for="message">Pesan:</label>
+                <textarea id="message" name="message"
+                rows="4" placeholder="Tuliskan pesan kamu..."></textarea>
+
+                <button type="submit">SUBMIT</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <hr>
+        <p>&copy; 2026 Albin Yafi Adimanggala. All Rights Reserved.</p>
+        <p>XI TKJ 1 | Teknik Komputer dan Jaringan</p>
+    </footer>
+
+</body>
+</html>
